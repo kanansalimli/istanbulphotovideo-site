@@ -7,6 +7,7 @@
   window.gtag = window.gtag || gtag;
   window.gtag('js', new Date());
   window.gtag('config', ID);
+  window.gtag('config', 'G-5RQP9G006N');
 
   var KEY = 'ipv_gads_click', fromAd = false;
   try {
